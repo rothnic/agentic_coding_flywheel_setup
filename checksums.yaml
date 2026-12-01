@@ -1,4 +1,4 @@
-# checksums.yaml - Auto-generated 2026-12-01T00:04:20+00:00
+# checksums.yaml - Auto-generated 2026-12-01T02:02:19+00:00
 # Run: ./scripts/lib/security.sh --update-checksums
 
 installers:
@@ -52,7 +52,7 @@ installers:
 
   ubs:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/ultimate_bug_scanner/master/install.sh"
-    sha256: "fdf748196f22c82bda14456acde63698451955c65b1d45341d2880729227b42f"
+    sha256: "af08713cf6112cdf4d1fc371be226f0fcadc5adfce073be351095b2262ea9783"
 
   slb:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/simultaneous_launch_button/main/scripts/install.sh"
