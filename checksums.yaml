@@ -1,4 +1,4 @@
-# checksums.yaml - Auto-generated 2026-12-25T16:01:06+00:00
+# checksums.yaml - Auto-generated 2026-12-27T10:00:57+00:00
 # Run: ./scripts/lib/security.sh --update-checksums
 
 installers:
@@ -12,7 +12,7 @@ installers:
 
   cass:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/coding_agent_session_search/main/install.sh"
-    sha256: "f8db1fd8ca06cf50c2913ebe926b71d2f060610c65cee3541ece6c98954f97e3"
+    sha256: "FETCH_FAILED"
 
   mcp_agent_mail:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/mcp_agent_mail/main/scripts/install.sh"
@@ -44,11 +44,11 @@ installers:
 
   cm:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/cass_memory_system/main/install.sh"
-    sha256: "6d3b6e85301919cd5eb9f8b0d50f5db7a766bc2cb66ce5149aa7fe13b2d8ef55"
+    sha256: "FETCH_FAILED"
 
   caam:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/coding_agent_account_manager/main/install.sh"
-    sha256: "FETCH_FAILED"
+    sha256: "512c85cd2b6e00ff305e0bd5921cb2892aa6be1b742bb11564b4ef913694c816"
 
   ubs:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/ultimate_bug_scanner/master/install.sh"
@@ -72,7 +72,7 @@ installers:
 
   bv:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/beads_viewer/main/install.sh"
-    sha256: "6621d67f5cc78255b43965bf3381f0a93ff55ceab55cbf39336b1681a0861f49"
+    sha256: "FETCH_FAILED"
 
   csctf:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/chat_shared_conversation_to_file/main/install.sh"
@@ -80,5 +80,5 @@ installers:
 
   ohmyzsh:
     url: "https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh"
-    sha256: "3f9f1b6269deddc51cdcab2a689f54821e6e62c24401f970de4bfafad328b2ef"
+    sha256: "FETCH_FAILED"
 
