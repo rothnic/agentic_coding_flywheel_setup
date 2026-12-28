@@ -1,4 +1,4 @@
-# checksums.yaml - Auto-generated 2026-12-28T08:02:04+00:00
+# checksums.yaml - Auto-generated 2026-12-28T12:02:09+00:00
 # Run: ./scripts/lib/security.sh --update-checksums
 
 installers:
@@ -16,7 +16,7 @@ installers:
 
   mcp_agent_mail:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/mcp_agent_mail/main/scripts/install.sh"
-    sha256: "FETCH_FAILED"
+    sha256: "98b662dd5f40b8a3909f70f30c93c6e509aad00f01203c8b1e48fa4f02e88fbc"
 
   dcg:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/destructive_command_guard/main/install.sh"
@@ -48,7 +48,7 @@ installers:
 
   caam:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/coding_agent_account_manager/main/install.sh"
-    sha256: "FETCH_FAILED"
+    sha256: "d5dc330c3c6d5cc688131ea4d961fd8b3b30893df068b2f081895a31fb390143"
 
   ubs:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/ultimate_bug_scanner/master/install.sh"
@@ -64,7 +64,7 @@ installers:
 
   nvm:
     url: "https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh"
-    sha256: "FETCH_FAILED"
+    sha256: "abdb525ee9f5b48b34d8ed9fc67c6013fb0f659712e401ecd88ab989b3af8f53"
 
   rust:
     url: "https://sh.rustup.rs"
