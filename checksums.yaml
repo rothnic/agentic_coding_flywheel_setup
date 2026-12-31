@@ -1,4 +1,4 @@
-# checksums.yaml - Auto-generated 2026-12-28T12:02:09+00:00
+# checksums.yaml - Auto-generated 2026-12-31T10:01:06+00:00
 # Run: ./scripts/lib/security.sh --update-checksums
 
 installers:
@@ -44,7 +44,7 @@ installers:
 
   cm:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/cass_memory_system/main/install.sh"
-    sha256: "FETCH_FAILED"
+    sha256: "6d3b6e85301919cd5eb9f8b0d50f5db7a766bc2cb66ce5149aa7fe13b2d8ef55"
 
   caam:
     url: "https://raw.githubusercontent.com/Dicklesworthstone/coding_agent_account_manager/main/install.sh"
@@ -80,5 +80,5 @@ installers:
 
   ohmyzsh:
     url: "https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh"
-    sha256: "3f9f1b6269deddc51cdcab2a689f54821e6e62c24401f970de4bfafad328b2ef"
+    sha256: "e014bc0b327a506de7f9db0d62149b2a41495d8a4630626c026904c2afbd7d6b"
 
